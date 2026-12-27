@@ -1,16 +1,30 @@
-# yukimura-site
+# 真田幸村 ─ 日本一の兵　公開サイト
 
-真田幸村伝の公開ページ（2026-11-10 作成）。App Store Connect の「プライバシーポリシー URL」「サポート URL」と、特定商取引法に基づく表記に使う。
-運営者の名前・屋号・メールアドレスは securelab-site・soroban-site と同じ。アプリは日本語だけなので、ページも日本語だけ。
-アプリは通信も解析もしない（課金は Apple の仕組みだけ）。アプリを変えて情報の扱いが変わったら privacy.html も直す。
+日本向け1.0.0の作品紹介、購入条件、サポートとプライバシーポリシー。日本語の静的HTML、共通CSS、幸村のアイコンで構成する。外部の解析用スクリプトは使わない。
 
-## 公開先
-
-2026年11月10日に GitHub Pages で公開した（hirokishingu/yukimura-site の main をそのまま配信。push すると数分で反映）。
-
-| ページ | URL |
+| ページ | GitHub PagesのURL |
 |---|---|
-| 紹介 | https://hirokishingu.github.io/yukimura-site/ |
-| プライバシーポリシー | https://hirokishingu.github.io/yukimura-site/privacy.html |
-| サポート | https://hirokishingu.github.io/yukimura-site/support.html |
-| 特定商取引法に基づく表記 | https://hirokishingu.github.io/yukimura-site/tokushoho.html |
+| 紹介 | [index.html](https://hirokishingu.github.io/yukimura-site/) |
+| サポート | [support.html](https://hirokishingu.github.io/yukimura-site/support.html) |
+| プライバシーポリシー | [privacy.html](https://hirokishingu.github.io/yukimura-site/privacy.html) |
+| 特定商取引法に基づく表記 | [tokushoho.html](https://hirokishingu.github.io/yukimura-site/tokushoho.html) |
+
+## 販売条件と原稿の同期
+
+- アプリ本体と序章＋第1〜4話が無料。第5話「天目山」から本編600円。任意の追加商品は助っ人・宮本武蔵200円、助っ人・前田慶次200円、幸村の別の姿160円。4品を個別に購入した場合の合計は1,160円。いずれも日本の税込価格。全品非消費型の買い切りで、自動更新なし、家族共有はオフ。同行は一度に1人。装いは大坂の陣の幸村向け3種セット。
+- 序章1戦を除いた生涯全45戦は無料4戦＋本編36戦＋条件付き5戦（本編で最大41戦を追加）。どちらかの結末を読むとEX3戦。腕試し8題は既存の戦への再挑戦で、無料範囲は長篠1題。
+- 絵巻37枚・名言の帖17項目・辞世の帖4首・列伝27編・年表22項目・合戦地図45戦。生涯の両ルートと条件行を含む本文は合計113,653字（11万字超）。
+- 商品、対応OS、価格、遊べる範囲はアプリ側の `docs/yukimura/STORE-DRAFT.md`、ストア原稿、StoreKitの試験設定と同時に確認する。価格改定では紹介・サポート・特商法表示と日本のApp Storeの実価格を揃える。
+- 保存項目、戦歴・読了証の共有、問い合わせ窓口の運用を変える場合は、プライバシーポリシー、アプリ内の説明、ASCの回答を見直す。
+
+## 公開前後の確認
+
+1. 販売者の正式表記、所在地・電話番号の購入前の開示体制、メールの受信・保管・削除運用、返品条件を確認する。
+2. 4ページを幅320〜375pxと大画面、文字拡大、ライト／ダークで確認。特商法の表とメールが横にはみ出さず、購入の復元、問い合わせ、Appleの返金申請へ移動できることを確認する。
+3. `img/icon-180.png` はアプリの幸村アイコンを180×180に縮小した不透明PNG。CSS・アイコン更新時は各ページの参照に付ける版も揃える。
+4. GitHub Pagesはmainブランチの内容を配信する。ローカルの変更だけでは公開されない。公開後に4つのURL、アプリ内の3リンク、ASCのサポート・プライバシーURL、アイコンと価格を再確認する。
+
+## 改定履歴
+
+- 2026年12月26日　1.0.0の4商品と収録数に統一し、案1の税込価格を反映。購入前の条件、復元とデータ移行、任意共有、メールの取扱いを更新。幸村アイコンとスマートフォン向けの表・折り返しを反映。
+- 2026年11月10日　初版をGitHub Pagesに公開。
